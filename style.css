@@ -943,3 +943,4 @@ footer {
 }
 .portrait-img{object-position:50% 0}
 .hero h1{font-size:clamp(40px,7vw,88px);line-height:.95}
+.person-card h3{font-weight:700}
